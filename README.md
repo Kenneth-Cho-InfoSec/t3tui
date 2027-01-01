@@ -112,4 +112,4 @@ This fork was updated from the original and improved upon using **Mistral Large 
 
 ## Licence
 
-[MIT](LICENSE). T3 Code, pulled in as a submodule under `vendor/t3code`, is also MIT.
+Licensed under the [Arcturus Public License v1.0](LICENSE) (`ArcPL-1.0`). T3 Code, pulled in as a submodule under `vendor/t3code`, retains its MIT license.
